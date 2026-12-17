@@ -14,6 +14,9 @@ overrides:
   # （seroval）、GHSA-68fv-2mgg-jv7q（source-map-js）
   seroval: ^1.6.3
   source-map-js: ^1.2.2
+  # audit 补丁 override（2026-12-17）：GHSA-p4f5-76q4-ffq7（vite <8.3.7 已升级至
+  # ^8.3.8）、semver ReDoS（<6.3.2，经 @babel/core 传递链进入 lockfile）
+  semver: ^6.3.2
 minimumReleaseAgeExclude:
   # @playwright/test 1.66.0 升级（2026-12-17）：发布未满 7 天，显式豁免
   - '@playwright/test@1.66.0'
