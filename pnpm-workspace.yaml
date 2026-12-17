@@ -15,6 +15,10 @@ overrides:
   seroval: ^1.6.3
   source-map-js: ^1.2.2
 minimumReleaseAgeExclude:
+  # @playwright/test 1.66.0 升级（2026-12-17）：发布未满 7 天，显式豁免
+  - '@playwright/test@1.66.0'
+  - playwright@1.66.0
+  - playwright-core@1.66.0
   - '@oxlint/binding-android-arm-eabi@1.72.0'
   - '@oxlint/binding-android-arm64@1.72.0'
   - '@oxlint/binding-darwin-arm64@1.72.0'
